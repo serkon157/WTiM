@@ -1,5 +1,3 @@
-Текст виступу спікера англійською мовою до кожного слайда презентації **WTiM\_Strategic\_Partnership\_Proposal.pdf**:
-
 ### Slide 1: Redesigning Polytechnic Chemistry for the Modern Industrial Era
 
 **Speaker Script:**  
@@ -54,4 +52,3 @@
 
 **Speaker Script:**  
 "To initiate this partnership, we invite potential partners to take two immediate steps. Through the Academic Integration Pathway, institutions can request our detailed ECTS Syllabus Matrix to evaluate module distribution and departmental alignment. Through the Institutional Partnership Pathway, partners can review the draft Memorandum of Understanding (MoU) to launch polytechnic consortium assembly and prepare joint Erasmus+ grant applications. Let us join forces to build the future of polytechnic chemistry together."  
-📊 **Можливості для розширення:** За вашим бажанням я можу також згенерувати на основі цього тексту оновлений документ у форматі **.docx** для роздруку виступу спікера або оформити презентаційні слайди у Studio.  
