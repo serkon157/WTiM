@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WTiM — Water Treatment in the Middle | Erasmus+ Consortium</title>
+  <meta name="description" content="International Erasmus+ Consortium Water Treatment in the Middle (WTiM) / RBT_WaterChem under the Polytechnic Chemistry initiative." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .lang-btn.active {
+      background-color: #0284c7;
+      color: #ffffff;
+      border-color: #0284c7;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-sky-200 selection:text-sky-900">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between py-3 gap-3">
+        <!-- Brand -->
+        <a href="#" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-sky-600 to-teal-600 flex items-center justify-center text-white font-bold shadow-sm">
+            W
+          </div>
+          <div>
+            <span class="font-extrabold text-slate-900 tracking-tight text-lg block leading-none">WTiM</span>
+            <span class="text-[11px] font-medium text-sky-700 tracking-wide uppercase">RBT_WaterChem • Erasmus+</span>
+          </div>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <a href="#methodology" id="nav-methodology" class="hover:text-sky-600 transition">Методологія RBE</a>
+          <a href="#infographic" id="nav-infographic" class="hover:text-sky-600 transition">Інфографіка та матеріали</a>
+          <a href="#curriculum" id="nav-curriculum" class="hover:text-sky-600 transition">Програма (120 ECTS)</a>
+          <a href="#grants" id="nav-grants" class="hover:text-sky-600 transition">Грантові треки</a>
+          <a href="#resources" id="nav-resources" class="hover:text-sky-600 transition">Медіа</a>
+          <a href="#contacts" id="nav-contacts" class="hover:text-sky-600 transition">Контакти</a>
+        </nav>
+
+        <!-- Language Switcher -->
+        <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-lg border border-slate-200" role="group" aria-label="Language switcher">
+          <button type="button" data-lang="ua" class="lang-btn active px-2.5 py-1 text-xs font-bold rounded-md border border-transparent transition">UA</button>
+          <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 text-xs font-bold rounded-md border border-transparent text-slate-700 hover:bg-white transition">EN</button>
+          <button type="button" data-lang="pl" class="lang-btn px-2.5 py-1 text-xs font-bold rounded-md border border-transparent text-slate-700 hover:bg-white transition">PL</button>
+          <button type="button" data-lang="eo" class="lang-btn px-2.5 py-1 text-xs font-bold rounded-md border border-transparent text-slate-700 hover:bg-white transition">EO</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-sky-900 via-sky-800 to-teal-900 text-white py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-sky-200 text-xs font-semibold mb-6">
+        <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+        <span id="hero-badge">Ініціатива «Polytechnic Chemistry» • Робоча назва: RBT_WaterChem</span>
+      </div>
+
+      <h1 id="hero-title" class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight max-w-4xl mb-6">
+        Water Treatment in the Middle (WTiM)
+      </h1>
+
+      <p id="hero-lead" class="text-lg sm:text-xl text-sky-100 leading-relaxed max-w-3xl mb-8">
+        Запрошуємо ваш заклад вищої освіти та промислові підприємства приєднатися до міжнародного консорціуму в межах проєкту Erasmus+ «Water Treatment in the Middle» (WTiM), розробленого в рамках ініціативи «Polytechnic Chemistry», робоча назва “RBT_WaterChem”.
+      </p>
+
+      <!-- Direct Action Hyperlinks -->
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="https://youtube.com/shorts/8IzjKweZmJw" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-white font-semibold text-sm shadow-lg transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          <span id="btn-yt-short">WTiM — YouTube Short</span>
+        </a>
+
+        <a href="https://serkon157.github.io/Active4th" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-sky-900 hover:bg-sky-50 font-semibold text-sm shadow-lg transition">
+          <span id="btn-active4th">Сайт загального проєкту (Active4th)</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <a href="#grants"
+           class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-sky-700/60 hover:bg-sky-700 border border-sky-400/30 text-white font-semibold text-sm transition">
+          <span id="btn-grants">Грантові треки (EMDM / KA2)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-20">
+
+    <!-- Section 1: Core Concept & Methodology (Points 2-6) -->
+    <section id="methodology" class="scroll-mt-24">
+      <div class="mb-8">
+        <span id="sec1-kicker" class="text-xs font-bold uppercase tracking-wider text-sky-600">Науково-освітня концепція</span>
+        <h2 id="sec1-title" class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Методологія RBE та інтегруюче ядро WTiM</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Point 2 -->
+        <article class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs font-bold text-sky-600 uppercase mb-2">02 • RBT</div>
+          <h3 id="p2-title" class="text-lg font-bold text-slate-900 mb-2">Мета та RBT-методологія</h3>
+          <p id="p2-text" class="text-slate-600 text-sm leading-relaxed"></p>
+        </article>
+
+        <!-- Point 3 -->
+        <article class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs font-bold text-teal-600 uppercase mb-2">03 • Core</div>
+          <h3 id="p3-title" class="text-lg font-bold text-slate-900 mb-2">Інтегруюче ядро</h3>
+          <p id="p3-text" class="text-slate-600 text-sm leading-relaxed"></p>
+        </article>
+
+        <!-- Point 4 -->
+        <article class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm md:col-span-2">
+          <div class="text-xs font-bold text-indigo-600 uppercase mb-2">04 • Chemistry Matrix</div>
+          <h3 id="p4-title" class="text-lg font-bold text-slate-900 mb-2">Хімія в контексті речовин і матеріалів</h3>
+          <p id="p4-text" class="text-slate-600 text-sm leading-relaxed"></p>
+        </article>
+
+        <!-- Point 5 -->
+        <article class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs font-bold text-emerald-600 uppercase mb-2">05 • RBE = RBT + RBL</div>
+          <h3 id="p5-title" class="text-lg font-bold text-slate-900 mb-2">RBE = RBT + RBL</h3>
+          <p id="p5-text" class="text-slate-600 text-sm leading-relaxed"></p>
+        </article>
+
+        <!-- Point 6 -->
+        <article class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="text-xs font-bold text-cyan-600 uppercase mb-2">06 • Open Source & AI</div>
+          <h3 id="p6-title" class="text-lg font-bold text-slate-900 mb-2">Цифрове моделювання досліджень</h3>
+          <p id="p6-text" class="text-slate-600 text-sm leading-relaxed"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Localized Infographic & Core Presentation Package -->
+    <section id="infographic" class="scroll-mt-24">
+      <div class="mb-8">
+        <span id="sec-info-kicker" class="text-xs font-bold uppercase tracking-wider text-teal-600">Візуалізація та презентаційні матеріали</span>
+        <h2 id="sec-info-title" class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Інфографіка та пакет документів проєкту</h2>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <!-- Localized Image Display -->
+        <div class="bg-slate-100 p-4 sm:p-6 border-b border-slate-200 flex justify-center">
+          <a id="info-img-link" href="./Docs/UA/%D0%9E%D1%81%D0%B2%D1%96%D1%82%D0%BD%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20WTiM%20%D1%96%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D1%96%D0%B9%D0%BD%D0%B0%20%D1%85%D1%96%D0%BC%D1%96%D1%8F.jpg" target="_blank" class="block max-w-4xl w-full group">
+            <img id="info-img"
+                 src="./Docs/UA/%D0%9E%D1%81%D0%B2%D1%96%D1%82%D0%BD%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20WTiM%20%D1%96%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D1%96%D0%B9%D0%BD%D0%B0%20%D1%85%D1%96%D0%BC%D1%96%D1%8F.jpg"
+                 alt="WTiM Infographic"
+                 class="w-full h-auto rounded-xl shadow-md border border-slate-200 group-hover:opacity-95 transition" />
+          </a>
+        </div>
+
+        <!-- Direct Hyperlinks to Localized Docs in Docs/{LANG}/ -->
+        <div class="p-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <a id="doc-inv-link" href="./Docs/UA/WTiM%20_%20Erasmus_invitation_UA.md" target="_blank"
+             class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:bg-sky-50/50 transition block">
+            <div class="text-xs font-bold text-sky-600 uppercase mb-1">Markdown</div>
+            <div id="doc-inv-label" class="font-bold text-slate-900 text-sm">Текст запрошення до консорціуму ↗</div>
+          </a>
+
+          <a id="doc-pres-link" href="./Docs/UA/Water_Treatment_in_the_Middle_UA.pdf" target="_blank"
+             class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:bg-sky-50/50 transition block">
+            <div class="text-xs font-bold text-rose-600 uppercase mb-1">PDF</div>
+            <div id="doc-pres-label" class="font-bold text-slate-900 text-sm">Презентація проєкту WTiM ↗</div>
+          </a>
+
+          <a id="doc-script-link" href="./Docs/UA/wtim-speaker-script-ua.md" target="_blank"
+             class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:bg-sky-50/50 transition block">
+            <div class="text-xs font-bold text-emerald-600 uppercase mb-1">Markdown</div>
+            <div id="doc-script-label" class="font-bold text-slate-900 text-sm">Текст доповіді до презентації ↗</div>
+          </a>
+
+          <a id="doc-img-dl-link" href="./Docs/UA/%D0%9E%D1%81%D0%B2%D1%96%D1%82%D0%BD%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20WTiM%20%D1%96%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D1%96%D0%B9%D0%BD%D0%B0%20%D1%85%D1%96%D0%BC%D1%96%D1%8F.jpg" target="_blank"
+             class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:bg-sky-50/50 transition block">
+            <div class="text-xs font-bold text-indigo-600 uppercase mb-1">JPG</div>
+            <div id="doc-img-label" class="font-bold text-slate-900 text-sm">Інфографіка у повній якості ↗</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Curriculum & Value Proposition (Points 7, 9-11) -->
+    <section id="curriculum" class="scroll-mt-24">
+      <div class="mb-8">
+        <span id="sec2-kicker" class="text-xs font-bold uppercase tracking-wider text-teal-600">Освітня архітектура та переваги</span>
+        <h2 id="sec2-title" class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Структура програми та цінність для партнерів</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6">
+        <!-- Point 7 & 9 -->
+        <div class="bg-gradient-to-br from-slate-900 to-slate-800 text-white p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-sky-400 uppercase mb-2">07 • 120 ECTS / 60 ECTS</div>
+            <h3 id="p7-title" class="text-lg font-bold mb-3">Структура навчальної програми</h3>
+            <p id="p7-text" class="text-slate-300 text-sm leading-relaxed mb-6"></p>
+          </div>
+          <div class="pt-4 border-t border-slate-700">
+            <div class="text-xs font-bold text-emerald-400 uppercase mb-1">09 • EU Priorities</div>
+            <h4 id="p9-title" class="text-sm font-bold text-white mb-1">Відповідність пріоритетам ЄС</h4>
+            <p id="p9-text" class="text-slate-300 text-xs leading-relaxed"></p>
+          </div>
+        </div>
+
+        <!-- Point 10: HEIs -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center font-bold mb-4">HEI</div>
+          <h3 id="p10-title" class="text-lg font-bold text-slate-900 mb-3">Переваги для ЗВО</h3>
+          <p id="p10-text" class="text-slate-600 text-sm leading-relaxed"></p>
+        </div>
+
+        <!-- Point 11: Industry -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center font-bold mb-4">IND</div>
+          <h3 id="p11-title" class="text-lg font-bold text-slate-900 mb-3">Переваги для індустрії</h3>
+          <p id="p11-text" class="text-slate-600 text-sm leading-relaxed"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Grant Trajectory & Erasmus Kits (Point 8 + erasmus-kits) -->
+    <section id="grants" class="scroll-mt-24">
+      <div class="mb-6">
+        <span id="sec3-kicker" class="text-xs font-bold uppercase tracking-wider text-indigo-600">08 • Стратегія фінансування</span>
+        <h2 id="sec3-title" class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Грантова траєкторія та архіви документів</h2>
+        <p id="p8-text" class="text-slate-600 text-sm mt-2 max-w-3xl"></p>
+      </div>
+
+      <!-- 3 Grant Tracks -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Option 1: EMDM -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded bg-amber-100 text-amber-800 mb-3">Варіант 1 • EMDM</span>
+            <h3 id="opt1-title" class="text-lg font-bold text-slate-900 mb-2">EMDM (Design Measures)</h3>
+            <p id="opt1-text" class="text-slate-600 text-sm leading-relaxed mb-4"></p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 space-y-2 text-sm">
+            <a id="opt1-link" href="./Docs/erasmus-kits/EMDM.zip"
+               class="block font-semibold text-sky-700 hover:text-sky-900 underline underline-offset-4">
+              Завантажити пакет документів EMDM.zip ↓
+            </a>
+          </div>
+        </div>
+
+        <!-- Option 2: KA220-HED / KA2 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded bg-sky-100 text-sky-800 mb-3">Варіант 2 • KA220-HED</span>
+            <h3 id="opt2-title" class="text-lg font-bold text-slate-900 mb-2">KA220-HED або KA2</h3>
+            <p id="opt2-text" class="text-slate-600 text-sm leading-relaxed mb-4"></p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 space-y-2 text-sm">
+            <a id="opt2-link" href="./Docs/erasmus-kits/KA220_HED.zip"
+               class="block font-semibold text-sky-700 hover:text-sky-900 underline underline-offset-4">
+              Завантажити пакет документів KA220_HED.zip ↓
+            </a>
+          </div>
+        </div>
+
+        <!-- Option 3: KA2 CBHE Strand 2 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 text-xs font-bold rounded bg-emerald-100 text-emerald-800 mb-3">Варіант 3 • CBHE Strand 2</span>
+            <h3 id="opt3-title" class="text-lg font-bold text-slate-900 mb-2">KA2 CBHE Strand 2</h3>
+            <p id="opt3-text" class="text-slate-600 text-sm leading-relaxed mb-4"></p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 space-y-2 text-sm">
+            <a id="opt3-link-zip" href="./Docs/erasmus-kits/KA2_CBHE.zip"
+               class="block font-semibold text-sky-700 hover:text-sky-900 underline underline-offset-4">
+              Завантажити пакет документів KA2_CBHE.zip ↓
+            </a>
+            <a id="opt3-link-yt" href="https://youtu.be/s887RwIiyw0" target="_blank" rel="noopener noreferrer"
+               class="block font-semibold text-red-600 hover:text-red-800 underline underline-offset-4">
+              Відеопрезентація UA з англ. дубляжем (YouTube) ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Knowledge Base & Media (YouTube & Portals) -->
+    <section id="resources" class="scroll-mt-24">
+      <div class="mb-8">
+        <span id="sec4-kicker" class="text-xs font-bold uppercase tracking-wider text-sky-600">Деталі та медіа</span>
+        <h2 id="sec4-title" class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Практична реалізація та відеоматеріали</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Block A: Polytechnic Chemistry -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <h3 id="res-a-title" class="text-lg font-bold text-slate-900 mb-4">Практична реалізація ініціативи RBT</h3>
+          <ul class="space-y-3 text-sm">
+            <li>
+              <a href="https://serkon157.github.io/PolytechnicChemistry/" target="_blank" rel="noopener noreferrer"
+                 class="font-semibold text-sky-700 hover:text-sky-900 underline underline-offset-4">
+                Сайт «Polytechnic Chemistry» (GitHub Pages) ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://youtu.be/JSadNixOyRM" target="_blank" rel="noopener noreferrer"
+                 class="font-semibold text-red-600 hover:text-red-800 underline underline-offset-4">
+                Polytechnic Chemistry — Відеоогляд (YouTube) ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://perspectives.pp.ua/index.php/vno/article/view/11174/11233" target="_blank" rel="noopener noreferrer"
+                 class="font-semibold text-sky-700 hover:text-sky-900 underline underline-offset-4">
+                Наукова стаття: Polytechnic Chemistry as a Model for the Transition to RBT (EN) ↗
+              </a>
+            </li>
+            <li>
+              <a href="./Docs/Common/WTiM%20_%20Erasmus_Common.md" target="_blank"
+                 class="font-semibold text-slate-700 hover:text-slate-900 underline underline-offset-4">
+                Зведений файл зовнішніх посилань (WTiM_Erasmus_Common.md) ↗
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Block B: WTiM Implementation -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <h3 id="res-b-title" class="text-lg font-bold text-slate-900 mb-4">Варіант реалізації на основі WTiM</h3>
+          <ul class="space-y-3 text-sm">
+            <li>
+              <a href="https://youtu.be/RjhphzuM4MM" target="_blank" rel="noopener noreferrer"
+                 class="font-semibold text-red-600 hover:text-red-800 underline underline-offset-4">
+                The Water Treatment Model (YouTube) ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://youtu.be/K-wvdWXstLU" target="_blank" rel="noopener noreferrer"
+                 class="font-semibold text-red-600 hover:text-red-800 underline underline-offset-4">
+                Доповідь на конференції 2025 року (YouTube) ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://youtu.be/Vo2VqaV2v2A" target="_blank" rel="noopener noreferrer"
+                 class="font-semibold text-red-600 hover:text-red-800 underline underline-offset-4">
+                Версія доповіді від NotebookLM — UA / EN (YouTube) ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://youtu.be/-pxQ-_uSgJs" target="_blank" rel="noopener noreferrer"
+                 class="font-semibold text-red-600 hover:text-red-800 underline underline-offset-4">
+                Відеопрезентація KA2 CBHE — English (YouTube) ↗
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer / Contacts -->
+  <footer id="contacts" class="bg-slate-900 text-slate-300 py-12 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+        <div>
+          <h2 id="footer-title" class="text-xl font-bold text-white">Контакти координатора проєкту</h2>
+          <p id="footer-sub" class="text-sm text-slate-400 mt-1">
+            Сергій Концевой — Національний технічний університет України «Київський політехнічний інститут імені Ігоря Сікорського»
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-4 text-sm font-medium">
+          <a href="mailto:kontsevoi.serhii@edu.kpi.ua" class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-white transition">
+            kontsevoi.serhii@edu.kpi.ua
+          </a>
+          <a href="https://t.me/serkon157" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-sky-700 text-white transition">
+            Telegram: @serkon157
+          </a>
+          <a href="https://www.linkedin.com/in/SerKon157" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-blue-700 text-white transition">
+            LinkedIn
+          </a>
+          <a href="https://www.facebook.com/groups/853644870520442" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-indigo-700 text-white transition">
+            Facebook
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-slate-800 text-xs text-slate-500 flex flex-wrap justify-between gap-2">
+        <span>WTiM (RBT_WaterChem) • Polytechnic Chemistry Initiative</span>
+        <span>Hosted on GitHub Pages (serkon157/WTiM)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 4-Language Dictionary & Switcher Script -->
+  <script>
+    const i18n = {
+      ua: {
+        nav: ["Методологія RBE", "Інфографіка та матеріали", "Програма (120 ECTS)", "Грантові треки", "Медіа", "Контакти"],
+        heroBadge: "Ініціатива «Polytechnic Chemistry» • Робоча назва: RBT_WaterChem",
+        heroTitle: "Water Treatment in the Middle (WTiM)",
+        heroLead: "Запрошуємо ваш заклад вищої освіти та промислові підприємства приєднатися до міжнародного консорціуму в межах проєкту Erasmus+ «Water Treatment in the Middle» (WTiM), розробленого в рамках ініціативи «Polytechnic Chemistry», робоча назва “RBT_WaterChem”.",
+        btnYtShort: "WTiM — YouTube Short",
+        btnActive4th: "Сайт загального проєкту (Active4th)",
+        btnGrants: "Грантові треки (EMDM / KA2)",
+        sec1Kicker: "Науково-освітня концепція",
+        sec1Title: "Методологія RBE та інтегруюче ядро WTiM",
+        p2Title: "2. Мета та RBT-методологія",
+        p2Text: "Головною метою ініціативи є подолання системної фрагментації фундаментальних хімічних дисциплін і модернізація вищої освіти шляхом впровадження дослідницько-орієнтованого викладання (Research-Based Teaching), в рамках якого викладання дисциплін базується на адаптованих наукових роботах та патентах. Для цього передбачається розробка відповідного програмного забезпечення на основі рішень з ШІ (типу Hermes Agent).",
+        p3Title: "3. Інтегруюче ядро",
+        p3Text: "Освітня концепція будується навколо комплексно-інтегруючого ядра технологій водопідготовки та водоочищення як об’єкта досліджень для створення нових реагентів і матеріалів для відповідних водних технологій.",
+        p4Title: "4. Хімія в контексті речовин і матеріалів",
+        p4Text: "Навчальний зміст передбачає чіткий інженерний поділ (в контексті водоочищення) усіх хімічних компонентів на витратні реагенти (коагулянти, флокулянти, ПАР, інгібітори накипоутворення та корозії) та довговічні матеріали (мембрани, іонообмінні смоли) у контексті відповідних розділів хімії (органічна, неорганічна, полімерна, електрохімія та хімія композитів).",
+        p5Title: "5. RBE = RBT + RBL",
+        p5Text: "Завдяки обов’язковій дослідницькій роботі студентів (RBL) з першого семестру навчання вони отримують і досліджують речовини та матеріали, тестують їх ефективність у лабораторіях (комплексна наукова діяльність), а також розробляють схеми їх промислового виробництва (хімічна інженерія) та способи їх впровадження у водоочищенні (інноваційна діяльність).",
+        p6Title: "6. Цифрове моделювання досліджень",
+        p6Text: "Активізація дослідницького типу мислення досягається також завдяки комп’ютерним засобам моделювання хімічних досліджень, а розробка відповідного програмного забезпечення на Open Source платформах із застосуванням штучного інтелекту є однією з основних задач цього проєкту.",
+        secInfoKicker: "Візуалізація та локальні матеріали (Docs/UA)",
+        secInfoTitle: "Інфографіка та презентаційний пакет проєкту",
+        docs: {
+          invUrl: "./Docs/UA/WTiM%20_%20Erasmus_invitation_UA.md",
+          invLabel: "Текст запрошення до консорціуму (MD) ↗",
+          presUrl: "./Docs/UA/Water_Treatment_in_the_Middle_UA.pdf",
+          presLabel: "Презентація проєкту WTiM (PDF) ↗",
+          scriptUrl: "./Docs/UA/wtim-speaker-script-ua.md",
+          scriptLabel: "Текст доповіді до презентації (MD) ↗",
+          imgUrl: "./Docs/UA/%D0%9E%D1%81%D0%B2%D1%96%D1%82%D0%BD%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%20WTiM%20%D1%96%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D1%96%D0%B9%D0%BD%D0%B0%20%D1%85%D1%96%D0%BC%D1%96%D1%8F.jpg",
+          imgLabel: "Освітня програма WTiM (JPG) ↗"
+        },
+        sec2Kicker: "Освітня архітектура та переваги",
+        sec2Title: "Структура програми та цінність для партнерів",
+        p7Title: "7. Структура навчальної програми",
+        p7Text: "Програма розрахована на 2 роки навчання (120 ECTS, 60 для KA220-HED) та поєднує універсальний перший рік ядра WTiM із подальшою спеціалізацією (не обов’язково в контексті водопідготовки) та кредитною мобільністю.",
+        p9Title: "9. Відповідність пріоритетам ЄС",
+        p9Text: "Проєкт повністю відповідає ключовим пріоритетам ЄС, зокрема European Green Deal, цифрової трансформації та стійкого зростання.",
+        p10Title: "10. Переваги для ЗВО",
+        p10Text: "Участь у консорціумі дозволить закладам освіти опанувати RBE підхід та підвищити міжнародну привабливість власних освітніх продуктів.",
+        p11Title: "11. Переваги для індустрії",
+        p11Text: "Для промислових партнерів це можливість отримати магістрів із потрійною системною експертизою, здатних одразу працювати на виробництві без додаткового перенавчання.",
+        sec3Kicker: "8. Стратегія фінансування",
+        sec3Title: "Грантова траєкторія та архіви документів",
+        p8Text: "Стратегічна траєкторія реалізації охоплює конкурси Erasmus+ KA220-HED, EMDM, KA2 CBHE та підготовку спільних або подвійних дипломів.",
+        opt1Title: "EMDM (Design Measures)",
+        opt1Text: "Подати заявку на EMDM (Design Measures) для покриття витрат на розробку спільної програми та узгодження акредитацій.",
+        opt1Label: "Завантажити пакет документів EMDM.zip ↓",
+        opt2Title: "KA220-HED або KA2",
+        opt2Text: "Паралельно подати KA220-HED або KA2 для розробки методичної та лабораторної бази під цю програму.",
+        opt2Label: "Завантажити пакет документів KA220_HED.zip ↓",
+        opt3Title: "KA2 CBHE Strand 2",
+        opt3Text: "Розбудова потенціалу вищої освіти (Capacity Building in Higher Education) — Strand 2.",
+        opt3ZipLabel: "Завантажити пакет документів KA2_CBHE.zip ↓",
+        opt3Yt: ["https://youtu.be/s887RwIiyw0", "Відеопрезентація UA з англ. дубляжем (YouTube) ↗"],
+        sec4Kicker: "Деталі та медіа",
+        sec4Title: "Практична реалізація та відеоматеріали",
+        resATitle: "Практична реалізація ініціативи RBT",
+        resBTitle: "Варіант реалізації на основі WTiM",
+        footerTitle: "Контакти координатора проєкту",
+        footerSub: "Сергій Концевой — КПІ ім. Ігоря Сікорського"
+      },
+      en: {
+        nav: ["RBE Methodology", "Infographic & Docs", "Curriculum (120 ECTS)", "Grant Tracks", "Media", "Contacts"],
+        heroBadge: "“Polytechnic Chemistry” Initiative • Working title: RBT_WaterChem",
+        heroTitle: "Water Treatment in the Middle (WTiM)",
+        heroLead: "We invite your higher education institution and industrial enterprises to join an international consortium within the Erasmus+ project “Water Treatment in the Middle” (WTiM), developed under the “Polytechnic Chemistry” initiative, working title "RBT_WaterChem."",
+        btnYtShort: "WTiM — YouTube Short",
+        btnActive4th: "General Project Website (Active4th)",
+        btnGrants: "Grant Tracks (EMDM / KA2)",
+        sec1Kicker: "Educational & Research Concept",
+        sec1Title: "RBE Methodology & WTiM Integrating Core",
+        p2Title: "2. Aim and RBT Methodology",
+        p2Text: "The main aim of the initiative is to overcome the systemic fragmentation of fundamental chemistry disciplines and to modernize higher education by introducing Research-Based Teaching (RBT), in which courses are taught based on adapted scientific papers and patents. To support this, we plan to develop dedicated software based on AI solutions (such as Hermes Agent).",
+        p3Title: "3. Integrating Core",
+        p3Text: "The educational concept is built around a comprehensive integrating core of water preparation and water purification technologies as an object of research aimed at creating new reagents and materials for the corresponding water technologies.",
+        p4Title: "4. Chemistry in the Context of Substances and Materials",
+        p4Text: "The curriculum content provides for a clear engineering division (in the context of water purification) of all chemical components into consumable reagents (coagulants, flocculants, surfactants, and scale and corrosion inhibitors) and durable materials (membranes and ion-exchange resins), within the context of the relevant branches of chemistry (organic, inorganic, polymer chemistry, electrochemistry, and chemistry of composites).",
+        p5Title: "5. RBE = RBT + RBL",
+        p5Text: "Thanks to mandatory student research work (Research-Based Learning, RBL) from the first semester, students obtain and study substances and materials, test their effectiveness in laboratories (comprehensive scientific activity), and also develop schemes for their industrial production (chemical engineering) and ways of implementing them in water purification (innovation activity).",
+        p6Title: "6. Digital Modeling of Research",
+        p6Text: "Research-oriented thinking is further stimulated by computer tools for modeling chemical research, and the development of the corresponding software on open-source platforms using artificial intelligence is one of the main tasks of this project.",
+        secInfoKicker: "Visualization & Localized Materials (Docs/EN)",
+        secInfoTitle: "Infographic & Project Presentation Package",
+        docs: {
+          invUrl: "./Docs/EN/WTiM%20_%20Erasmus_invitation_EN.md",
+          invLabel: "Consortium Invitation Text (MD) ↗",
+          presUrl: "./Docs/EN/WTiM_Strategic_Partnership_Proposal_EN.pdf",
+          presLabel: "Strategic Partnership Proposal (PDF) ↗",
+          scriptUrl: "./Docs/EN/wtim-speaker-script-en.md",
+          scriptLabel: "Presentation Speaker Script (MD) ↗",
+          imgUrl: "./Docs/EN/WTiM%20Chemical%20Education%20Framework.jpg",
+          imgLabel: "WTiM Chemical Education Framework (JPG) ↗"
+        },
+        sec2Kicker: "Program Architecture & Value",
+        sec2Title: "Study Program Structure & Partner Benefits",
+        p7Title: "7. Structure of the Study Program",
+        p7Text: "The program is designed for 2 years of study (120 ECTS; 60 for KA220-HED) and combines a universal first year of the WTiM core with subsequent specialization (not necessarily in the context of water treatment) and credit mobility.",
+        p9Title: "9. Alignment with EU Priorities",
+        p9Text: "The project is fully aligned with key EU priorities, in particular the European Green Deal, digital transformation, and sustainable growth.",
+        p10Title: "10. Benefits for Higher Education Institutions",
+        p10Text: "Participation in the consortium will allow educational institutions to master the RBE approach and enhance the international attractiveness of their own educational products.",
+        p11Title: "11. Benefits for Industry",
+        p11Text: "For industrial partners, this is an opportunity to recruit master’s graduates with triple systemic expertise who can start working in production immediately, without additional retraining.",
+        sec3Kicker: "8. Funding Strategy",
+        sec3Title: "Grant Pathway & Erasmus Document Kits",
+        p8Text: "The strategic implementation pathway covers the Erasmus+ KA220-HED, EMDM, and KA2 CBHE calls, as well as the preparation of joint or double degrees.",
+        opt1Title: "EMDM (Design Measures)",
+        opt1Text: "Apply for EMDM (Design Measures) to cover the costs of developing a joint program and coordinating accreditations.",
+        opt1Label: "Download EMDM Document Kit (EMDM.zip) ↓",
+        opt2Title: "KA220-HED or KA2",
+        opt2Text: "In parallel, submit KA220-HED or KA2 to develop the methodological and laboratory base for this program.",
+        opt2Label: "Download KA220-HED Document Kit (KA220_HED.zip) ↓",
+        opt3Title: "KA2 CBHE Strand 2",
+        opt3Text: "Capacity Building in Higher Education (CBHE) — Strand 2.",
+        opt3ZipLabel: "Download KA2 CBHE Document Kit (KA2_CBHE.zip) ↓",
+        opt3Yt: ["https://youtu.be/-pxQ-_uSgJs", "Video Presentation (YouTube) ↗"],
+        sec4Kicker: "Details & Media",
+        sec4Title: "Practical Implementation & Video Resources",
+        resATitle: "Practical Implementation of the RBT Initiative",
+        resBTitle: "Implementation Option Based on WTiM",
+        footerTitle: "Project Coordinator Contacts",
+        footerSub: "Serhii Kontsevoi — Igor Sikorsky Kyiv Polytechnic Institute"
+      },
+      pl: {
+        nav: ["Metodologia RBE", "Infografika i dokumenty", "Program (120 ECTS)", "Ścieżki grantowe", "Media", "Kontakt"],
+        heroBadge: "Inicjatywa «Polytechnic Chemistry» • Nazwa robocza: RBT_WaterChem",
+        heroTitle: "Water Treatment in the Middle (WTiM)",
+        heroLead: "Zapraszamy Państwa uczelnię oraz przedsiębiorstwa przemysłowe do dołączenia do międzynarodowego konsorcjum w ramach projektu Erasmus+ „Water Treatment in the Middle” (WTiM), opracowanego w ramach inicjatywy „Polytechnic Chemistry”, o roboczej nazwie „RBT_WaterChem”.",
+        btnYtShort: "WTiM — YouTube Short",
+        btnActive4th: "Strona ogólna projektu (Active4th)",
+        btnGrants: "Warianty grantowe (EMDM / KA2)",
+        sec1Kicker: "Koncepcja naukowo-edukacyjna",
+        sec1Title: "Metodologia RBE i rdzeń integrujący WTiM",
+        p2Title: "2. Cel i metodologia RBT",
+        p2Text: "Głównym celem inicjatywy jest przezwyciężenie systemowej fragmentaryzacji podstawowych dyscyplin chemicznych oraz modernizacja szkolnictwa wyższego poprzez wdrożenie nauczania opartego na badaniach (Research-Based Teaching), w ramach którego przedmioty są prowadzone w oparciu o adaptowane prace naukowe i patenty. W tym celu planuje się opracowanie odpowiedniego oprogramowania opartego na rozwiązaniach sztucznej inteligencji (typu Hermes Agent).",
+        p3Title: "3. Rdzeń integrujący",
+        p3Text: "Koncepcja kształcenia została zbudowana wokół kompleksowego rdzenia integrującego technologie uzdatniania i oczyszczania wody jako przedmiotu badań służących tworzeniu nowych odczynników i materiałów dla odpowiednich technologii wodnych.",
+        p4Title: "4. Chemia w kontekście substancji i materiałów",
+        p4Text: "Treści programowe przewidują wyraźny podział inżynierski (w kontekście oczyszczania wody) wszystkich składników chemicznych na odczynniki zużywalne (koagulanty, flokulanty, substancje powierzchniowo czynne, inhibitory osadzania kamienia i korozji) oraz materiały trwałe (membrany, żywice jonowymienne) w kontekście odpowiednich działów chemii (organicznej, nieorganicznej, polimerów, elektrochemii oraz chemii kompozytów).",
+        p5Title: "5. RBE = RBT + RBL",
+        p5Text: "Dzięki obowiązkowej pracy badawczej studentów (RBL) od pierwszego semestru studiów otrzymują oni i badają substancje oraz materiały, testują ich skuteczność w laboratoriach (kompleksowa działalność naukowa), a także opracowują schematy ich produkcji przemysłowej (inżynieria chemiczna) oraz sposoby ich wdrażania w oczyszczaniu wody (działalność innowacyjna).",
+        p6Title: "6. Cyfrowe modelowanie badań",
+        p6Text: "Pobudzanie myślenia badawczego osiąga się również dzięki komputerowym narzędziom do modelowania badań chemicznych, a opracowanie odpowiedniego oprogramowania na platformach Open Source z wykorzystaniem sztucznej inteligencji jest jednym z głównych zadań tego projektu.",
+        secInfoKicker: "Wizualizacja i materiały lokalne (Docs/PL)",
+        secInfoTitle: "Infografika i pakiet prezentacyjny projektu",
+        docs: {
+          invUrl: "./Docs/PL/WTiM_Erasmus_invitation_PL.md",
+          invLabel: "Tekst zaproszenia do konsorcjum (MD) ↗",
+          presUrl: "./Docs/PL/WTiM_Educational_Blueprint_PL.pdf",
+          presLabel: "Prezentacja projektu WTiM (PDF) ↗",
+          scriptUrl: "./Docs/PL/wtim-speaker-script-pl.md",
+          scriptLabel: "Tekst wystąpienia do prezentacji (MD) ↗",
+          imgUrl: "./Docs/PL/Program%20Edukacyjny%20WTiM.jpg",
+          imgLabel: "Program Edukacyjny WTiM (JPG) ↗"
+        },
+        sec2Kicker: "Architektura programu i korzyści",
+        sec2Title: "Struktura programu studiów i wartość dla partnerów",
+        p7Title: "7. Struktura programu studiów",
+        p7Text: "Program jest przewidziany na 2 lata studiów (120 ECTS, 60 dla KA220-HED) i łączy uniwersalny pierwszy rok rdzenia WTiM z dalszą specjalizacją (niekoniecznie w kontekście uzdatniania wody) oraz mobilnością kredytową.",
+        p9Title: "9. Zgodność z priorytetami UE",
+        p9Text: "Projekt jest w pełni zgodny z kluczowymi priorytetami UE, w szczególności z Europejskim Zielonym Ładem (European Green Deal), transformacją cyfrową i zrównoważonym rozwojem.",
+        p10Title: "10. Korzyści dla uczelni",
+        p10Text: "Udział w konsorcjum pozwoli uczelniom opanować podejście RBE oraz zwiększyć międzynarodową atrakcyjność własnej oferty edukacyjnej.",
+        p11Title: "11. Korzyści dla przemysłu",
+        p11Text: "Dla partnerów przemysłowych jest to możliwość pozyskania magistrów o potrójnej, systemowej wiedzy eksperckiej, zdolnych od razu podjąć pracę w produkcji bez dodatkowego przeszkalania.",
+        sec3Kicker: "8. Strategia finansowania",
+        sec3Title: "Ścieżka grantowa i archiwa dokumentów",
+        p8Text: "Strategiczna ścieżka realizacji obejmuje konkursy Erasmus+ KA220-HED, EMDM, KA2 CBHE oraz przygotowanie wspólnych lub podwójnych dyplomów.",
+        opt1Title: "EMDM (Design Measures)",
+        opt1Text: "Złożyć wniosek o EMDM (Design Measures) na pokrycie kosztów opracowania wspólnego programu i uzgodnienia akredytacji.",
+        opt1Label: "Pobierz pakiet dokumentów EMDM.zip ↓",
+        opt2Title: "KA220-HED lub KA2",
+        opt2Text: "Równolegle złożyć wniosek o KA220-HED lub KA2 na opracowanie bazy metodycznej i laboratoryjnej dla tego programu.",
+        opt2Label: "Pobierz pakiet dokumentów KA220_HED.zip ↓",
+        opt3Title: "KA2 CBHE Strand 2",
+        opt3Text: "Budowanie potencjału w szkolnictwie wyższym (KA2 CBHE) — Strand 2.",
+        opt3ZipLabel: "Pobierz pakiet dokumentów KA2_CBHE.zip ↓",
+        opt3Yt: ["https://youtu.be/s887RwIiyw0", "Prezentacja wideo z ang. dubbingiem (YouTube) ↗"],
+        sec4Kicker: "Szczegóły i media",
+        sec4Title: "Praktyczna realizacja i materiały wideo",
+        resATitle: "Praktyczna realizacja inicjatywy RBT",
+        resBTitle: "Wariant realizacji na bazie WTiM",
+        footerTitle: "Kontakt z koordynatorem projektu",
+        footerSub: "Serhii Kontsevoi — Politechnika Kijowska im. Igora Sikorskiego"
+      },
+      eo: {
+        nav: ["RBE-metodologio", "Infografiko kaj dokumentoj", "Programo (120 ECTS)", "Grantvojoj", "Amaskomunikiloj", "Kontaktoj"],
+        heroBadge: "Iniciato «Polytechnic Chemistry» • Labora nomo: RBT_WaterChem",
+        heroTitle: "Water Treatment in the Middle (WTiM)",
+        heroLead: "Ni invitas vian altlernejon kaj industriajn entreprenojn aliĝi al internacia konsorcio ene de la projekto Erasmus+ “Water Treatment in the Middle” (WTiM), ellaborita en la kadro de la iniciato “Polytechnic Chemistry”, labora nomo "RBT_WaterChem."",
+        btnYtShort: "WTiM — YouTube Short",
+        btnActive4th: "Retejo de la ĝenerala projekto (Active4th)",
+        btnGrants: "Grantvariantoj (EMDM / KA2)",
+        sec1Kicker: "Scienc-eduka koncepto",
+        sec1Title: "RBE-metodologio kaj integra kerno de WTiM",
+        p2Title: "2. Celo kaj RBT-metodologio",
+        p2Text: "La ĉefa celo de la iniciato estas superi la sistemecan fragmentiĝon de fundamentaj kemiaj fakoj kaj modernigi la superan edukadon per enkonduko de esplor-bazita instruado (Research-Based Teaching, RBT), en kiu kursoj estas instruataj surbaze de adaptitaj sciencaj verkoj kaj patentoj. Por subteni tion, ni planas ellabori dediĉitan programaron surbaze de AI-solvoj (kiel Hermes Agent).",
+        p3Title: "3. Integra kerno",
+        p3Text: "La eduka koncepto estas konstruita ĉirkaŭ ampleksa integra kerno de teknologioj de akvopretigo kaj akvopurigo kiel objekto de esplorado, celanta krei novajn reagentojn kaj materialojn por la respondaj akvaj teknologioj.",
+        p4Title: "4. Kemio en la kunteksto de substancoj kaj materialoj",
+        p4Text: "La instrua enhavo antaŭvidas klaran inĝenieran dividon (en la kunteksto de akvopurigo) de ĉiuj kemiaj komponantoj en konsumeblajn reagentojn (koaguliloj, flokuliloj, surfaktaĵoj, kaj inhibiciiloj de skvamoformiĝo kaj korodo) kaj daŭrajn materialojn (membranoj kaj joninterŝanĝaj rezinoj), ene de la kunteksto de la respondaj branĉoj de kemio (organika, neorganika, kemio de polimeroj, elektrokemio kaj kemio de kompozitoj).",
+        p5Title: "5. RBE = RBT + RBL",
+        p5Text: "Dank’ al deviga esplorlaboro de studentoj (Research-Based Learning, RBL) ekde la unua semestro, studentoj akiras kaj studas substancojn kaj materialojn, testas ilian efikecon en laboratorioj (ampleksa scienca agado), kaj ankaŭ ellaboras skemojn de ilia industria produktado (kemia inĝenierado) kaj manierojn de ilia enkonduko en akvopurigo (novigada agado).",
+        p6Title: "6. Cifereca modeligado de esploroj",
+        p6Text: "Esplor-orientita pensado estas plie stimulata de komputilaj iloj por modeligi kemiajn esplorojn, kaj la ellaborado de la responda programaro sur malfermkodaj platformoj uzante artefaritan inteligenton estas unu el la ĉefaj taskoj de ĉi tiu projekto.",
+        secInfoKicker: "Bildigo kaj lokaj materialoj (Docs/EO)",
+        secInfoTitle: "Infografiko kaj prezentaĵa pakaĵo de la projekto",
+        docs: {
+          invUrl: "./Docs/EO/WTiM_Erasmus_invitation_EO.md",
+          invLabel: "Invitoteksto al la konsorcio (MD) ↗",
+          presUrl: "./Docs/EO/Modernizing_Polytechnic_Chemistry_EO.pdf",
+          presLabel: "Prezentaĵo de la projekto (PDF) ↗",
+          scriptUrl: "./Docs/EO/wtim-speaker-script-eo.md",
+          scriptLabel: "Prelega teksto por la prezentaĵo (MD) ↗",
+          imgUrl: "./Docs/EO/WTiM%20Infografiko%20(Esperanto).jpg",
+          imgLabel: "WTiM Infografiko (JPG) ↗"
+        },
+        sec2Kicker: "Eduka arkitekturo kaj avantaĝoj",
+        sec2Title: "Strukturo de la studprogramo kaj valoro por partneroj",
+        p7Title: "7. Strukturo de la studprogramo",
+        p7Text: "La programo estas dezajnita por 2 jaroj da studado (120 ECTS; 60 por KA220-HED) kaj kombinas universalan unuan jaron de la kerno de WTiM kun posta specialiĝo (ne nepre en la kunteksto de akvopretigo) kaj kredita movebleco.",
+        p9Title: "9. Konformeco kun la prioritatoj de EU",
+        p9Text: "La projekto plene konformas al la ŝlosilaj prioritatoj de EU, precipe European Green Deal, cifereca transformo kaj daŭrigebla kresko.",
+        p10Title: "10. Avantaĝoj por altlernejoj",
+        p10Text: "Partopreno en la konsorcio permesos al edukaj institucioj ekregi la aliron RBE kaj plifortigi la internacian allogecon de siaj propraj edukaj produktoj.",
+        p11Title: "11. Avantaĝoj por industrio",
+        p11Text: "Por industriaj partneroj ĉi tio estas ŝanco varbi magistrojn kun trobla sistema spertiĝo, kiuj povas tuj komenci labori en produktado sen plia kromtrejnado.",
+        sec3Kicker: "8. Financada strategio",
+        sec3Title: "Grantvojo kaj arkivoj de dokumentoj",
+        p8Text: "La strategia realiga vojo kovras la alvokojn Erasmus+ KA220-HED, EMDM kaj KA2 CBHE, same kiel la preparadon de komunaj aŭ duoblaj diplomoj.",
+        opt1Title: "EMDM (Design Measures)",
+        opt1Text: "Submeti kandidatiĝon al EMDM (Design Measures) por kovri la kostojn de ellaborado de la komuna programo kaj de interkonsentado pri akreditoj.",
+        opt1Label: "Elŝuti pakaĵon de dokumentoj EMDM.zip ↓",
+        opt2Title: "KA220-HED aŭ KA2",
+        opt2Text: "Paralele submeti KA220-HED aŭ KA2 por ellaborado de metodika kaj laboratoria bazo por ĉi tiu programo.",
+        opt2Label: "Elŝuti pakaĵon de dokumentoj KA220_HED.zip ↓",
+        opt3Title: "KA2 CBHE Strand 2",
+        opt3Text: "Kapablokonstruado en supera edukado (KA2 CBHE) — Strand 2.",
+        opt3ZipLabel: "Elŝuti pakaĵon de dokumentoj KA2_CBHE.zip ↓",
+        opt3Yt: ["https://youtu.be/-pxQ-_uSgJs", "Video-prezentaĵo (YouTube) ↗"],
+        sec4Kicker: "Detaloj kaj amaskomunikiloj",
+        sec4Title: "Praktika realigo kaj videomaterialoj",
+        resATitle: "Praktika realigo de la iniciato RBT",
+        resBTitle: "Realiga varianto surbaze de WTiM",
+        footerTitle: "Kontaktoj de la projektkunordiganto",
+        footerSub: "Serhii Kontsevoi — Nacia Teknika Universitato de Ukrainio «Kijiva Politeknika Instituto Igor Sikorsky»"
+      }
+    };
+
+    function setLanguage(lang) {
+      const t = i18n[lang] || i18n.ua;
+      document.documentElement.lang = lang === 'ua' ? 'uk' : lang;
+
+      // Update active button state
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+        if (btn.dataset.lang !== lang) {
+          btn.classList.add('text-slate-700');
+        } else {
+          btn.classList.remove('text-slate-700');
+        }
+      });
+
+      // Nav
+      const navIds = ['nav-methodology', 'nav-infographic', 'nav-curriculum', 'nav-grants', 'nav-resources', 'nav-contacts'];
+      navIds.forEach((id, idx) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = t.nav[idx];
+      });
+
+      // Hero & Sections
+      const textMap = {
+        'hero-badge': t.heroBadge,
+        'hero-title': t.heroTitle,
+        'hero-lead': t.heroLead,
+        'btn-yt-short': t.btnYtShort,
+        'btn-active4th': t.btnActive4th,
+        'btn-grants': t.btnGrants,
+        'sec1-kicker': t.sec1Kicker,
+        'sec1-title': t.sec1Title,
+        'p2-title': t.p2Title,
+        'p2-text': t.p2Text,
+        'p3-title': t.p3Title,
+        'p3-text': t.p3Text,
+        'p4-title': t.p4Title,
+        'p4-text': t.p4Text,
+        'p5-title': t.p5Title,
+        'p5-text': t.p5Text,
+        'p6-title': t.p6Title,
+        'p6-text': t.p6Text,
+        'sec-info-kicker': t.secInfoKicker,
+        'sec-info-title': t.secInfoTitle,
+        'sec2-kicker': t.sec2Kicker,
+        'sec2-title': t.sec2Title,
+        'p7-title': t.p7Title,
+        'p7-text': t.p7Text,
+        'p9-title': t.p9Title,
+        'p9-text': t.p9Text,
+        'p10-title': t.p10Title,
+        'p10-text': t.p10Text,
+        'p11-title': t.p11Title,
+        'p11-text': t.p11Text,
+        'sec3-kicker': t.sec3Kicker,
+        'sec3-title': t.sec3Title,
+        'p8-text': t.p8Text,
+        'opt1-title': t.opt1Title,
+        'opt1-text': t.opt1Text,
+        'opt1-link': t.opt1Label,
+        'opt2-title': t.opt2Title,
+        'opt2-text': t.opt2Text,
+        'opt2-link': t.opt2Label,
+        'opt3-title': t.opt3Title,
+        'opt3-text': t.opt3Text,
+        'opt3-link-zip': t.opt3ZipLabel,
+        'sec4-kicker': t.sec4Kicker,
+        'sec4-title': t.sec4Title,
+        'res-a-title': t.resATitle,
+        'res-b-title': t.resBTitle,
+        'footer-title': t.footerTitle,
+        'footer-sub': t.footerSub
+      };
+
+      for (const [id, val] of Object.entries(textMap)) {
+        const el = document.getElementById(id);
+        if (el) el.textContent = val;
+      }
+
+      // Update localized Infographic & Docs
+      const infoImg = document.getElementById('info-img');
+      const infoImgLink = document.getElementById('info-img-link');
+      const docImgDlLink = document.getElementById('doc-img-dl-link');
+      const docImgLabel = document.getElementById('doc-img-label');
+
+      if (infoImg) infoImg.src = t.docs.imgUrl;
+      if (infoImgLink) infoImgLink.href = t.docs.imgUrl;
+      if (docImgDlLink) docImgDlLink.href = t.docs.imgUrl;
+      if (docImgLabel) docImgLabel.textContent = t.docs.imgLabel;
+
+      const docInvLink = document.getElementById('doc-inv-link');
+      const docInvLabel = document.getElementById('doc-inv-label');
+      if (docInvLink) docInvLink.href = t.docs.invUrl;
+      if (docInvLabel) docInvLabel.textContent = t.docs.invLabel;
+
+      const docPresLink = document.getElementById('doc-pres-link');
+      const docPresLabel = document.getElementById('doc-pres-label');
+      if (docPresLink) docPresLink.href = t.docs.presUrl;
+      if (docPresLabel) docPresLabel.textContent = t.docs.presLabel;
+
+      const docScriptLink = document.getElementById('doc-script-link');
+      const docScriptLabel = document.getElementById('doc-script-label');
+      if (docScriptLink) docScriptLink.href = t.docs.scriptUrl;
+      if (docScriptLabel) docScriptLabel.textContent = t.docs.scriptLabel;
+
+      // CBHE YouTube link
+      const opt3YtEl = document.getElementById('opt3-link-yt');
+      if (opt3YtEl) {
+        opt3YtEl.href = t.opt3Yt[0];
+        opt3YtEl.textContent = t.opt3Yt[1];
+      }
+
+      localStorage.setItem('wtim_lang', lang);
+    }
+
+    // Bind events
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    });
+
+    // Initialize from URL parameter (?lang=en) or localStorage or default 'ua'
+    const urlLang = new URLSearchParams(window.location.search).get('lang');
+    const savedLang = localStorage.getItem('wtim_lang');
+    const initialLang = ['ua', 'en', 'pl', 'eo'].includes(urlLang)
+      ? urlLang
+      : (['ua', 'en', 'pl', 'eo'].includes(savedLang) ? savedLang : 'ua');
+
+    setLanguage(initialLang);
+  </script>
+</body>
+</html>
